@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# LaTeX build artifacts (if any writeup sources live here)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Note: figures/ is intentionally tracked (plots referenced by the README).
